@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import FishTable from '@/components/FishTable';
 import { FaqJsonLd } from '@/components/JsonLd';
+import { AdContainerZone } from '@/components/AdSlot';
 
 export const metadata = {
   title: 'How to Fish Wiki: Fish, Bosses & Walkthrough',
@@ -95,6 +96,8 @@ export default function HomePage() {
           <span className="block text-sm font-bold text-white mt-1">Troubleshoot saves and co-op →</span>
         </Link>
       </section>
+
+      <AdContainerZone />
 
       <section className="space-y-6">
         <h2 className="text-2xl font-bold text-white">Straight from the Game</h2>
