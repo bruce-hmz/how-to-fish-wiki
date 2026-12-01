@@ -3,9 +3,9 @@ import Link from 'next/link';
 import { BOSSES_DATABASE } from '@/lib/data';
 
 export const metadata = {
-  title: 'All Bosses: Summon Items & Progression',
+  title: 'All Bosses: Order, Summon Bait & Drops',
   description:
-    'Every How to Fish boss — Spider Crab, Giant Piranha, Pufferfish, Albatross, Old Pike, Blue Shark, Goblin Shark, and the final Mutated Bowhead Whale — with verified summon items and what each kill unlocks.',
+    'Every How to Fish boss in order — Spider Crab, Giant Piranha, Pufferfish, Albatross, and Mutated Bowhead Whale — with summon baits, drops, and island unlocks.',
   alternates: { canonical: 'https://howtofish101.com/bosses/' },
 };
 

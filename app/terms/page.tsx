@@ -2,7 +2,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service – How to Fish Wiki',
+  title: 'Terms of Service',
   description:
     'Terms of service for How to Fish Wiki. Understand acceptable use, intellectual property, disclaimers, and liability limitations.',
   alternates: { canonical: 'https://howtofish101.com/terms/' },

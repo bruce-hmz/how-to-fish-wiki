@@ -2,7 +2,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy – How to Fish Wiki',
+  title: 'Privacy Policy',
   description:
     'Privacy policy for How to Fish Wiki. Learn how we handle analytics, cookies, third-party services, and your rights under GDPR and CCPA.',
   alternates: { canonical: 'https://howtofish101.com/privacy/' },

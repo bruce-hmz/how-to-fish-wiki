@@ -4,8 +4,8 @@ import { ArticleJsonLd, FaqJsonLd } from '@/components/JsonLd';
 import Sources from '@/components/Sources';
 
 export const metadata = {
-  title: 'Error 0x11C7 Fix: Smart App Control',
-  description: 'How to Fish fails to launch with error 0x11C7 when Windows Smart App Control blocks the exe. Verify Steam files first, then adjust the security setting safely.',
+  title: 'Fix Error 0x11C7 (App Control Blocked)',
+  description: 'Fix Steam Error 0x11C7 ("Application Control Policy has blocked this file") in How to Fish: verify files, check Protection History, and clear Smart App Control.',
   alternates: { canonical: 'https://howtofish101.com/troubleshooting/error-0x11c7/' },
 };
 

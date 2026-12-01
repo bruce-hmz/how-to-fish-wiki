@@ -3,8 +3,8 @@ import ArchipelagoMap from '@/components/ArchipelagoMap';
 import Breadcrumb from '@/components/Breadcrumb';
 
 export const metadata = {
-  title: 'Interactive Route Map, Zones & Hotspots',
-  description: 'The How to Fish archipelago in canonical stage order: what each zone contains, navigation tools worth buying, and which circulating map rumors survived fact-checking.',
+  title: 'Full Map: All 5 Islands, Zones & Bosses',
+  description: 'Interactive How to Fish archipelago map covering all 5 islands in stage order: boss arenas, shop hotspots, compass upgrades, and exact route progression.',
   alternates: { canonical: 'https://howtofish101.com/map/' },
 };
 

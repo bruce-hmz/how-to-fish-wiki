@@ -2,7 +2,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About Us – How to Fish Wiki',
+  title: 'About Us',
   description:
     'Learn about How to Fish Wiki, an independent community resource for the 2026 fishing game by Dazed Games. Our mission, coverage, and how to get in touch.',
   alternates: { canonical: 'https://howtofish101.com/about/' },

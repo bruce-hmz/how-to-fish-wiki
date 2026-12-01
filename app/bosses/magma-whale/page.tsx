@@ -3,9 +3,9 @@ import Sources from '@/components/Sources';
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Mutated Bowhead Whale — Final Boss Guide (How to Fish)',
+  title: 'Final Boss Guide: Mutated Bowhead Whale',
   description:
-    'The How to Fish final boss is the Mutated Bowhead Whale on the volcano island: Fish Bucket → Bowhead Whale → final fight. Community tactics, the 1.0.12 explosive fix, and the Handyman bare-hands achievement.',
+    'How to summon and beat the How to Fish final boss (Mutated Bowhead Whale) on Volcano Island: Fish Bucket chain, Patch 1.0.12 explosive fix, and fight tips.',
   alternates: { canonical: 'https://howtofish101.com/bosses/magma-whale/' },
 };
 

@@ -4,8 +4,8 @@ import { FaqJsonLd, ArticleJsonLd } from '@/components/JsonLd';
 import Sources from '@/components/Sources';
 
 export const metadata = {
-  title: 'First Boss in How to Fish: the Giant Spider Crab',
-  description: 'The first boss in How to Fish is the Giant Spider Crab at the starter lighthouse. Summon it with the Empty Beer Can, punish its dizzy window, and trade the shell for the Boat Keys.',
+  title: 'First Boss Guide: Giant Spider Crab',
+  description: 'Beat the first boss in How to Fish (Giant Spider Crab at the starter lighthouse): summon it with the Empty Beer Can and trade its shell for the Boat Keys.',
   alternates: { canonical: 'https://howtofish101.com/bosses/first-boss/' },
 };
 

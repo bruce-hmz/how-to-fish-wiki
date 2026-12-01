@@ -4,7 +4,7 @@ import { FaqJsonLd } from '@/components/JsonLd';
 import Sources from '@/components/Sources';
 
 export const metadata = {
-  title: 'Boat Keys, Engine Upgrades & Missing-Boat Bug',
+  title: 'How to Get Boat Keys & Engine Upgrades',
   description: 'How to get the Boat Keys in How to Fish (Spider Crab shell trade), what engine upgrades do, and what to do if your boat goes missing after an update.',
   alternates: { canonical: 'https://howtofish101.com/boat/' },
 };

@@ -5,7 +5,7 @@ import { FaqJsonLd } from '@/components/JsonLd';
 export const metadata = {
   title: 'How to Fish Wiki: Fish, Bosses & Walkthrough',
   description:
-    'How to Fish guides for finding species, following boss progression, choosing lures, and recovering from save or co-op problems. Evidence notes identify official, community, and disputed details.',
+    'Complete How to Fish wiki & walkthrough: all fish species, boss summon items, island route map, boat keys, Drip Fish guide, and save or co-op bug fixes.',
   alternates: { canonical: 'https://howtofish101.com/' },
 };
 

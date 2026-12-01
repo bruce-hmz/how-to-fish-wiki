@@ -4,8 +4,8 @@ import { ArticleJsonLd, FaqJsonLd } from '@/components/JsonLd';
 import Sources from '@/components/Sources';
 
 export const metadata = {
-  title: 'Fix: Items & Weapons Disappeared — Triage and Recovery',
-  description: 'Weapons, radar, or quest items vanished in How to Fish? Triage your loss type first — burned vs despawned vs physically flung — then follow the recovery ladder and patch-by-patch loss table without overwriting your save.',
+  title: 'Fix: Items & Weapons Disappeared Guide',
+  description: 'Lost weapons, radar, or quest items in How to Fish after death, crash, or update? Identify burned, despawned, or flung gear and recover safely from backup.',
   alternates: { canonical: 'https://howtofish101.com/troubleshooting/items-disappeared/' },
 };
 

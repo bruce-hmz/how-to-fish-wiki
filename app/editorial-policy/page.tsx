@@ -2,7 +2,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Editorial Policy – How to Fish Wiki',
+  title: 'Editorial Policy',
   description:
     'How How to Fish Wiki sources, verifies, and corrects game data: source hierarchy, no-fabrication rule, spoiler policy, and update cadence.',
   alternates: { canonical: 'https://howtofish101.com/editorial-policy/' },

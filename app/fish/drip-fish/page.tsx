@@ -4,9 +4,8 @@ import { FaqJsonLd } from '@/components/JsonLd';
 import Sources from '@/components/Sources';
 
 export const metadata = {
-  title: 'Drip Fish Guide: Every Confirmed Catch & Gachapon Use',
-  description: 'How to Fish Drip creatures explained: confirmed variants like the Voxelfish hunt, why Island 1 feels more generous, real RNG talk without made-up percentages, and how the Casino gachapon pays out.'
-      .replace('|', ''),
+  title: 'All Drip Fish: Confirmed List & Gachapon',
+  description: 'Every confirmed Drip Fish variant in How to Fish, why Island 1 drops feel higher, lure tips without fake drop rates, and how Casino gachapon trades work.',
   alternates: { canonical: 'https://howtofish101.com/fish/drip-fish/' },
 };
 
